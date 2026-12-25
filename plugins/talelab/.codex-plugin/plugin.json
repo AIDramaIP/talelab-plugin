@@ -1,6 +1,6 @@
 {
   "name": "talelab",
-  "version": "1.0.3",
+  "version": "1.0.5",
   "description": "Write, storyboard, film and cut short dramas on your TaleLab canvas.",
   "author": { "name": "TaleLab", "email": "info@talelab.ai", "url": "https://studio.talelab.ai" },
   "homepage": "https://studio.talelab.ai/connect",
