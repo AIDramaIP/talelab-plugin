@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "talelab": {
+      "type": "http",
+      "url": "https://studio.talelab.ai/api/mcp"
+    }
+  }
+}

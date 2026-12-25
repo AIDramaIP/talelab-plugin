@@ -1,0 +1,26 @@
+{
+  "name": "talelab",
+  "version": "1.0.1",
+  "description": "Write, storyboard, film and cut short dramas on your TaleLab canvas.",
+  "author": { "name": "TaleLab", "email": "info@talelab.ai", "url": "https://studio.talelab.ai" },
+  "homepage": "https://studio.talelab.ai/connect",
+  "repository": "https://github.com/AIDramaIP/talelab-plugin",
+  "license": "MIT",
+  "keywords": ["video", "short drama", "storyboard", "script", "editing"],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "TaleLab",
+    "shortDescription": "Make short dramas on a canvas",
+    "longDescription": "Ask your assistant to write the story, plan the shots, make the pictures and videos, and cut the episode. It works on your canvas in TaleLab Studio while you watch, and every change can be undone. Pictures and videos use TaleLab credits, and you see the price first.",
+    "developerName": "TaleLab",
+    "category": "Creativity",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://studio.talelab.ai",
+    "privacyPolicyURL": "https://studio.talelab.ai/privacy",
+    "termsOfServiceURL": "https://studio.talelab.ai/terms",
+    "defaultPrompt": ["Show me how TaleLab works in a new project", "Write me a one-minute short drama", "Draw a lead character. Tell me the price first"],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png"
+  }
+}

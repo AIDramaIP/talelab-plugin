@@ -1,0 +1,12 @@
+{
+  "name": "talelab",
+  "interface": { "displayName": "TaleLab" },
+  "plugins": [
+    {
+      "name": "talelab",
+      "source": { "source": "local", "path": "./plugins/talelab" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Creativity"
+    }
+  ]
+}

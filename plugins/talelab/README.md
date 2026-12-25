@@ -1,0 +1,35 @@
+# TaleLab
+
+Make short dramas on your TaleLab canvas by asking your assistant: write the story, plan the shots, make the pictures and videos, film a few seconds again, cut the episode and export it. You watch it happen in TaleLab Studio, and every change can be undone.
+
+## What is in it
+
+- One skill, `talelab`, which tells the assistant how TaleLab's tools work together.
+- The address of TaleLab's MCP server, `https://studio.talelab.ai/api/mcp`.
+
+There are no hooks, no scripts and no local programs.
+
+## What it connects to
+
+Only TaleLab's MCP server. You sign in to TaleLab in your browser and allow access; no key is stored in this plugin. The assistant can then read and change the TaleLab projects you can open. What it sends there is what the work needs, such as the text it writes for you or a file you ask it to upload. You can disconnect it at any time at https://studio.talelab.ai/connect.
+
+Reading, writing and editing are free. Pictures, videos and text that TaleLab writes use the credits of your TaleLab account, and you see the price before anything starts.
+
+## Install
+
+```
+/plugin install talelab --marketplace AIDramaIP/talelab-plugin
+```
+
+## Try
+
+- "Show me how TaleLab works in a new project"
+- "Write me a one-minute short drama"
+- "Draw a lead character. Tell me the price first."
+
+Once you have an episode:
+
+- "Tidy up the canvas I have open"
+- "The hand looks wrong at 0:07. Film just that moment again."
+
+[Privacy](https://studio.talelab.ai/privacy) · [Terms](https://studio.talelab.ai/terms) · info@talelab.ai

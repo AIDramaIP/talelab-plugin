@@ -1,0 +1,13 @@
+{
+  "name": "talelab",
+  "owner": { "name": "TaleLab", "email": "info@talelab.ai" },
+  "metadata": { "description": "TaleLab for your assistant: make short dramas on your canvas by asking." },
+  "plugins": [
+    {
+      "name": "talelab",
+      "source": "./plugins/talelab",
+      "description": "Write, storyboard, film and cut short dramas on your TaleLab canvas.",
+      "category": "design"
+    }
+  ]
+}

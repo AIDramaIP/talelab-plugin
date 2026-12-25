@@ -1,0 +1,16 @@
+{
+  "name": "talelab",
+  "displayName": "TaleLab",
+  "version": "1.0.1",
+  "description": "Write, storyboard, film and cut short dramas on your TaleLab canvas.",
+  "author": { "name": "TaleLab", "email": "info@talelab.ai", "url": "https://studio.talelab.ai" },
+  "homepage": "https://studio.talelab.ai/connect",
+  "repository": "https://github.com/AIDramaIP/talelab-plugin",
+  "license": "MIT",
+  "keywords": ["video", "short drama", "storyboard", "script", "editing"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://studio.talelab.ai/install.md",
+  "supportUrl": "https://studio.talelab.ai/connect",
+  "privacyPolicyUrl": "https://studio.talelab.ai/privacy",
+  "termsOfServiceUrl": "https://studio.talelab.ai/terms"
+}

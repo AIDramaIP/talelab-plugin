@@ -1,0 +1,27 @@
+# TaleLab plugin
+
+Make short dramas on your [TaleLab](https://studio.talelab.ai) canvas from Claude Code or Codex. See [what is in the plugin](plugins/talelab/README.md).
+
+## Install
+
+Claude Code:
+
+```
+/plugin install talelab --marketplace AIDramaIP/talelab-plugin
+```
+
+Then type `/reload-plugins`, open `/mcp`, choose talelab and sign in.
+
+Codex:
+
+```bash
+codex plugin marketplace add AIDramaIP/talelab-plugin
+codex plugin add talelab@talelab
+codex mcp login talelab
+```
+
+Then start a new conversation and say "Try TaleLab".
+
+## License
+
+[MIT](LICENSE). The license covers the files in this repository. TaleLab itself is a service with its own [terms](https://studio.talelab.ai/terms).
