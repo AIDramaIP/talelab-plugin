@@ -92,5 +92,5 @@ When someone has just connected TaleLab, or asks to try it, show them in one sma
 
 - When your app shows TaleLab's cards in the chat, the person already sees the pictures and lists on them: do not repeat them.
 - `delete_project` only when the person asks to delete that project. It can be restored for 30 days.
-- This is version **1.0.5** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
+- This is version **1.0.6** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
 - No `talelab` tools, or they ask for a sign-in: read https://studio.talelab.ai/install.md and do its steps. They sign the person in again and give you the tools. Do not send the person to a settings menu for it.

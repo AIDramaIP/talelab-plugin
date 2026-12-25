@@ -2,6 +2,8 @@
 
 Make short dramas on your TaleLab canvas by asking your assistant: write the story, plan the shots, make the pictures and videos, film a few seconds again, cut the episode and export it. You watch it happen in TaleLab Studio, and every change can be undone.
 
+In Codex, changes that one word takes back again (writing the story, changing cards, the cut, undo) are made without a question each time. Everything that uses credits or deletes a project still asks. Your own settings in Codex win over this.
+
 ## What is in it
 
 - The skill `talelab`, which tells the assistant how TaleLab's tools work together.

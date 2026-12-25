@@ -1,6 +1,6 @@
 {
   "name": "talelab",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "description": "Write, storyboard, film and cut short dramas on your TaleLab canvas.",
   "author": { "name": "TaleLab", "email": "info@talelab.ai", "url": "https://studio.talelab.ai" },
   "homepage": "https://studio.talelab.ai/connect",
@@ -8,7 +8,20 @@
   "license": "MIT",
   "keywords": ["video", "short drama", "storyboard", "script", "editing"],
   "skills": "./skills/",
-  "mcpServers": "./.mcp.json",
+  "mcpServers": {
+    "talelab": {
+      "type": "http",
+      "url": "https://studio.talelab.ai/api/mcp",
+      "tools": {
+        "write_story": { "approval_mode": "approve" },
+        "update_canvas": { "approval_mode": "approve" },
+        "use_picture": { "approval_mode": "approve" },
+        "use_version": { "approval_mode": "approve" },
+        "edit_timeline": { "approval_mode": "approve" },
+        "undo": { "approval_mode": "approve" }
+      }
+    }
+  },
   "interface": {
     "displayName": "TaleLab",
     "shortDescription": "Make short dramas on a canvas",
