@@ -4,7 +4,8 @@ Make short dramas on your TaleLab canvas by asking your assistant: write the sto
 
 ## What is in it
 
-- One skill, `talelab`, which tells the assistant how TaleLab's tools work together.
+- The skill `talelab`, which tells the assistant how TaleLab's tools work together.
+- The skill `update`, with which it checks its own version and brings itself up to date.
 - The address of TaleLab's MCP server, `https://studio.talelab.ai/api/mcp`.
 
 There are no hooks, no scripts and no local programs.
@@ -30,6 +31,7 @@ Reading, writing and editing are free. Pictures, videos and text that TaleLab wr
 Once you have an episode:
 
 - "Tidy up the canvas I have open"
+- "Is my TaleLab plugin up to date?"
 - "The hand looks wrong at 0:07. Film just that moment again."
 
 [Privacy](https://studio.talelab.ai/privacy) · [Terms](https://studio.talelab.ai/terms) · info@talelab.ai

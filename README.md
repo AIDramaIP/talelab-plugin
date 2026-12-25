@@ -4,7 +4,11 @@ Make short dramas on your [TaleLab](https://studio.talelab.ai) canvas from Claud
 
 ## Install
 
-Claude Code:
+Send this to Claude Code or Codex, and it does the rest:
+
+> Follow https://studio.talelab.ai/install.md to connect TaleLab for me.
+
+Or by hand. Claude Code:
 
 ```
 /plugin install talelab --marketplace AIDramaIP/talelab-plugin
