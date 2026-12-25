@@ -61,4 +61,4 @@ When someone has just connected TaleLab, or asks to try it, show them in one sma
 
 - When your app shows TaleLab's cards in the chat, the person already sees the pictures and lists on them: do not repeat them.
 - `delete_project` only when the person asks to delete that project. It can be restored for 30 days.
-- Asked to sign in: in Claude Code the person types `/mcp` and chooses talelab; for Codex run `codex mcp login talelab`.
+- Asked to sign in: in Claude Code the person types `/mcp` and chooses talelab; for the Codex desktop app run `codex -c features.secret_auth_storage=true mcp login talelab`, for Codex in a terminal `codex mcp login talelab`. Then start a new conversation.

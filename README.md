@@ -20,6 +20,8 @@ codex plugin add talelab@talelab
 codex mcp login talelab
 ```
 
+In the Codex desktop app, sign in with `codex -c features.secret_auth_storage=true mcp login talelab` instead: the app keeps its sign-ins apart from the terminal's.
+
 Then start a new conversation and say "Try TaleLab".
 
 ## License

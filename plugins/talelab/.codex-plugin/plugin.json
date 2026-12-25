@@ -1,6 +1,6 @@
 {
   "name": "talelab",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Write, storyboard, film and cut short dramas on your TaleLab canvas.",
   "author": { "name": "TaleLab", "email": "info@talelab.ai", "url": "https://studio.talelab.ai" },
   "homepage": "https://studio.talelab.ai/connect",
@@ -19,6 +19,7 @@
     "websiteURL": "https://studio.talelab.ai",
     "privacyPolicyURL": "https://studio.talelab.ai/privacy",
     "termsOfServiceURL": "https://studio.talelab.ai/terms",
+    "supportURL": "https://github.com/AIDramaIP/talelab-plugin/issues",
     "defaultPrompt": ["Show me how TaleLab works in a new project", "Write me a one-minute short drama", "Draw a lead character. Tell me the price first"],
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png"
