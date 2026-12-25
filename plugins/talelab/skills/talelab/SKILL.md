@@ -45,30 +45,32 @@ Write it yourself, or have TaleLab write or review it with `craft`, which uses c
 This is the order TaleLab's own crew works in, and what makes the best film. Each answer of a tool names the next step.
 
 1. **Story**: outline, cast, locations, then the script. Free.
-2. **Style**: the person chooses it. Offer three or four that suit the story, each with a line on how it would look and its example picture (`view_cards` with `styles`, free), or their own words. Save it with `set_style`.
+2. **Style and video model**: the person chooses both, asked in one message. For the style offer three or four that suit the story, each with a line on how it would look and its example picture (`show_cards` with `styles`, free), or their own words, and save it with `set_style`. For the video model offer two or three (`list_models`), each with how long it films at once, its sizes and what a second costs, say which you would take, and save it with `set_video_model`.
 3. **Looks**: part `look`, one image prompt for every person and place, in that style. Free.
 4. **Their pictures**: one price for all of them. Show them, ask whether they are right, and change what is not. Every video is filmed from them, so this is where people stay the same from shot to shot. A picture that is there already, made on another card or uploaded by the person, becomes someone's or a place's with `use_picture`. So does somebody saved in their library, and with add_as they join the cast in the same step.
-5. **Shots, then video prompts.** Free. Each clip takes the pictures of its people and its place by itself.
+5. **Shots, then video prompts.** Free. A clip can be as long as the chosen video model films at once. Plan few and long ones: people, light and sound stay the same inside a clip, and a change of scene can be in it. Each clip takes the pictures of its people and its place by itself.
 6. **Videos**, one after another. `stop_job` ends the row when the person has seen enough.
 7. **Cut and export.** Free.
 
-It is advice, not a rule: do any step the person asks for, whenever they ask. When they say "take it to the finished film", go all the way, and still stop twice: once for the style and once with the pictures of the people. Skip these only when they told you to decide everything yourself.
+It is advice, not a rule: do any step the person asks for, whenever they ask. When they say "take it to the finished film", go all the way, and still stop twice: once for the style and the video model, and once with the pictures of the people. Skip these only when they told you to decide everything yourself.
 
 ## Make pictures and videos: uses credits
 
 1. Write the prompt, shape and settings on the card and wire its reference cards to it.
-2. `generate_cards` gives one price for up to 20 cards. Nothing has started yet.
+2. `generate_cards` gives one price for up to 20 cards. Nothing has started yet. When you tell them the price, say what it buys too: which model, what size, how long or how many.
 3. The person says yes on the price card or on the canvas. You may say it for them with `approve_cards` only when they agreed to this price in this conversation, or told you to approve prices yourself.
 4. `get_job` follows the work. Only say it started, finished or was charged when a tool says so.
-5. Look at the result with `view_cards` before you call it good.
+5. Look at the result with `view_cards` before you call it good. The person has it already: the price card turns into the result by itself. `show_cards` is for candidates they should choose from and for what they ask to see, once each. Every call of it puts another card into the chat.
 
 Videos of an episode are made one after another, each going on from the last frame before it. The best film is made one shot at a time: look at it, fit the next prompt to how it ended, then make that one.
+
+Several reference pictures for one video: a shot takes the pictures of its people, its place and its objects by itself; to another video card, wire each picture card. This works on every model, up to the number `list_models` gives, also on one that by itself takes only a first and a last frame, such as Kling 4.5 Preview: TaleLab puts the pictures on one numbered picture and films from that. "Image 2" in a prompt is the second picture. On such a model a first frame of your own replaces the references, so choose one of the two. `stitch_pictures` is for a person who wants that one picture on the canvas, to see it or to arrange it. Then wire only that picture to the video, and "Image 2" is number 2 on it.
 
 When a moment of a finished video is wrong, look closer with `view_cards` (`start`, `end`) and offer a `retake` of only those seconds in `generate_cards`. Make the whole clip again when most of it is wrong or they ask for it.
 
 A shot that was made more than once keeps every version. `use_version` shows another one, on its card and in the cut.
 
-Without a project: `prepare_image`, `prepare_video` or `prepare_remix` gives the price, `approve_generation` says the agreed yes, `get_generation` shows the result. `list_models` and `list_assets` tell what there is to use; `save_to_library` keeps a picture as a character, location or prop, and `change_library` likes, deletes, restores and renames what is there.
+Without a project: `prepare_image`, `prepare_video` or `prepare_remix` gives the price, `approve_generation` says the agreed yes, `get_generation` waits for the result. `list_models` and `list_assets` tell what there is to use; `save_to_library` keeps a picture as a character, location or prop, and `change_library` likes, deletes, restores and renames what is there.
 
 Before a remix, ask once whether everyone in the clip and the pictures is an adult and whether they may use the likeness of the people in the pictures.
 
@@ -92,5 +94,5 @@ When someone has just connected TaleLab, or asks to try it, show them in one sma
 
 - When your app shows TaleLab's cards in the chat, the person already sees the pictures and lists on them: do not repeat them.
 - `delete_project` only when the person asks to delete that project. It can be restored for 30 days.
-- This is version **1.0.6** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
+- This is version **1.0.7** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
 - No `talelab` tools, or they ask for a sign-in: read https://studio.talelab.ai/install.md and do its steps. They sign the person in again and give you the tools. Do not send the person to a settings menu for it.
