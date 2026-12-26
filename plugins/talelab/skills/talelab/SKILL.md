@@ -58,7 +58,7 @@ It is advice, not a rule: do any step the person asks for, whenever they ask. Wh
 
 1. Write the prompt, shape and settings on the card and wire its reference cards to it.
 2. `generate_cards` gives one price for up to 20 cards. Nothing has started yet. When you tell them the price, say what it buys too: which model, what size, how long or how many.
-3. The person says yes on the price card or on the canvas. You may say it for them with `approve_cards` only when they agreed to this price in this conversation, or told you to approve prices yourself.
+3. The person says yes on the price card, or to you in the chat. Their canvas asks nothing. You may say it for them with `approve_cards` only when they agreed to this price in this conversation, or told you to approve prices yourself.
 4. `get_job` follows the work. Only say it started, finished or was charged when a tool says so.
 5. Look at the result with `view_cards` before you call it good. The person has it already: the price card turns into the result by itself. `show_cards` is for candidates they should choose from and for what they ask to see, once each. Every call of it puts another card into the chat.
 
@@ -67,6 +67,8 @@ Videos of an episode are made one after another, each going on from the last fra
 Several reference pictures for one video: a shot takes the pictures of its people, its place and its objects by itself; to another video card, wire each picture card. This works on every model, up to the number `list_models` gives, also on one that by itself takes only a first and a last frame, such as Kling 4.5 Preview: TaleLab puts the pictures on one numbered picture and films from that. "Image 2" in a prompt is the second picture. On such a model a first frame of your own replaces the references, so choose one of the two. `stitch_pictures` is for a person who wants that one picture on the canvas, to see it or to arrange it. Then wire only that picture to the video, and "Image 2" is number 2 on it.
 
 When a moment of a finished video is wrong, look closer with `view_cards` (`start`, `end`) and offer a `retake` of only those seconds in `generate_cards`. Make the whole clip again when most of it is wrong or they ask for it.
+
+A retake is as long as what it replaces. When it needs more time, such as for a line that was cut off, add a video card and make it with `frames`: it starts and ends exactly on the seconds of the footage you name. Look at it, then put it into the cut with `edit_timeline`.
 
 A shot that was made more than once keeps every version. `use_version` shows another one, on its card and in the cut.
 
@@ -78,7 +80,7 @@ Before a remix, ask once whether everyone in the clip and the pictures is an adu
 
 ## Cut and export: free
 
-`read_timeline` reads an episode's cut, `edit_timeline` changes it in one save, `export_video` makes the MP4 and `get_job` brings its download link.
+`read_timeline` reads an episode's cut, `edit_timeline` changes it in one save, `export_video` makes the MP4 and `get_job` brings its download link. Cut here, not with a video program of your own: the person sees the cut on their Edit page and can go on with it.
 
 ## Try it out: free
 
@@ -94,5 +96,5 @@ When someone has just connected TaleLab, or asks to try it, show them in one sma
 
 - When your app shows TaleLab's cards in the chat, the person already sees the pictures and lists on them: do not repeat them.
 - `delete_project` only when the person asks to delete that project. It can be restored for 30 days.
-- This is version **1.0.8** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
+- This is version **1.0.9** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
 - No `talelab` tools, or they ask for a sign-in: read https://studio.talelab.ai/install.md and do its steps. They sign the person in again and give you the tools. Do not send the person to a settings menu for it.

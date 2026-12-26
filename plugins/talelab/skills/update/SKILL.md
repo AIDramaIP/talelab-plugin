@@ -5,7 +5,7 @@ description: Check which version of the TaleLab plugin is installed and bring it
 
 # Update TaleLab
 
-This is version **1.0.8** of the plugin. Do the steps yourself; the person has nothing to type.
+This is version **1.0.9** of the plugin. Do the steps yourself; the person has nothing to type.
 
 1. **Find the newest version**: `curl -fsSL https://studio.talelab.ai/install.md | grep -m1 "newest version"`
 2. **The same version**: say that TaleLab is up to date and which version it is. Stop here.
