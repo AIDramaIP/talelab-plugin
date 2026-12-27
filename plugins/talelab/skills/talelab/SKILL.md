@@ -82,6 +82,8 @@ Before a remix, ask once whether everyone in the clip and the pictures is an adu
 
 `read_timeline` reads an episode's cut, `edit_timeline` changes it in one save, `export_video` makes the MP4 and `get_job` brings its download link. Cut here, not with a video program of your own: the person sees the cut on their Edit page and can go on with it.
 
+Most generated clips bring music of their own, often faint and although their prompt asked for none. Before you lay music under a cut, and whenever the person wants a clip without its music, call `remove_music`: the lines, the effects and the sound of the place stay. It takes a minute or two for each video, `get_job` follows it, and the cut has a new revision when it is done, so read it again before you go on. Never turn a clip down or mute it to be rid of its music: its effects go with it. When a clip's own music is what the scene needs, leave it and lay none over it.
+
 ## Try it out: free
 
 When someone has just connected TaleLab, or asks to try it, show them in one small round that it works. Say at the start that nothing here uses credits.
@@ -96,5 +98,5 @@ When someone has just connected TaleLab, or asks to try it, show them in one sma
 
 - When your app shows TaleLab's cards in the chat, the person already sees the pictures and lists on them: do not repeat them.
 - `delete_project` only when the person asks to delete that project. It can be restored for 30 days.
-- This is version **1.0.9** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
+- This is version **1.0.10** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
 - No `talelab` tools, or they ask for a sign-in: read https://studio.talelab.ai/install.md and do its steps. They sign the person in again and give you the tools. Do not send the person to a settings menu for it.
