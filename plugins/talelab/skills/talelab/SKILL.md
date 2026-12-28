@@ -78,11 +78,13 @@ Before a remix, ask once whether everyone in the clip and the pictures is an adu
 
 `get_account` shows the credits left. They are bought in Studio.
 
-## Cut and export: free
+## Cut and export: free, except new music
 
 `read_timeline` reads an episode's cut, `edit_timeline` changes it in one save, `export_video` makes the MP4 and `get_job` brings its download link. Cut here, not with a video program of your own: the person sees the cut on their Edit page and can go on with it.
 
 Most generated clips bring music of their own, often faint and although their prompt asked for none. Before you lay music under a cut, and whenever the person wants a clip without its music, call `remove_music`: the lines, the effects and the sound of the place stay. It takes a minute or two for each video, `get_job` follows it, and the cut has a new revision when it is done, so read it again before you go on. Never turn a clip down or mute it to be rid of its music: its effects go with it. When a clip's own music is what the scene needs, leave it and lay none over it.
+
+When the person wants music that does not exist yet, `compose_music` has it composed. This costs credits: it names a price and waits for a yes, like `generate_cards`. The composer watches the seconds of the cut that you name and hears nothing. Name one scene or turn, not the whole film, and brief it as the tool says. Cut the picture first. A finished piece lies on the Music track by itself, so read the cut again before you go on.
 
 ## Try it out: free
 
@@ -98,5 +100,5 @@ When someone has just connected TaleLab, or asks to try it, show them in one sma
 
 - When your app shows TaleLab's cards in the chat, the person already sees the pictures and lists on them: do not repeat them.
 - `delete_project` only when the person asks to delete that project. It can be restored for 30 days.
-- This is version **1.0.10** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
+- This is version **1.0.11** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
 - No `talelab` tools, or they ask for a sign-in: read https://studio.talelab.ai/install.md and do its steps. They sign the person in again and give you the tools. Do not send the person to a settings menu for it.
