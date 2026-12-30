@@ -8,13 +8,13 @@ In Codex, changes that one word takes back again (writing the story, changing ca
 
 - The skill `talelab`, which tells the assistant how TaleLab's tools work together.
 - The skill `update`, with which it checks its own version and brings itself up to date.
-- The address of TaleLab's MCP server, `https://studio.talelab.ai/api/mcp`.
+- The address of TaleLab's MCP server, `https://www.talelab.ai/api/mcp`.
 
 There are no hooks, no scripts and no local programs.
 
 ## What it connects to
 
-Only TaleLab's MCP server. You sign in to TaleLab in your browser and allow access; no key is stored in this plugin. The assistant can then read and change the TaleLab projects you can open. What it sends there is what the work needs, such as the text it writes for you or a file you ask it to upload. You can disconnect it at any time at https://studio.talelab.ai/connect.
+Only TaleLab's MCP server. You sign in to TaleLab in your browser and allow access; no key is stored in this plugin. The assistant can then read and change the TaleLab projects you can open. What it sends there is what the work needs, such as the text it writes for you or a file you ask it to upload. You can disconnect it at any time at https://www.talelab.ai/connect.
 
 Reading, writing and editing are free. Pictures, videos and text that TaleLab writes use the credits of your TaleLab account, and you see the price before anything starts.
 
@@ -36,4 +36,4 @@ Once you have an episode:
 - "Is my TaleLab plugin up to date?"
 - "The hand looks wrong at 0:07. Film just that moment again."
 
-[Privacy](https://studio.talelab.ai/privacy) · [Terms](https://studio.talelab.ai/terms) · info@talelab.ai
+[Privacy](https://www.talelab.ai/privacy) · [Terms](https://www.talelab.ai/terms) · info@talelab.ai

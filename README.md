@@ -1,12 +1,14 @@
 # TaleLab plugin
 
-Make short dramas on your [TaleLab](https://studio.talelab.ai) canvas from Claude Code or Codex. See [what is in the plugin](plugins/talelab/README.md).
+Make short dramas on your [TaleLab](https://www.talelab.ai) canvas from Claude Code or Codex. See [what is in the plugin](plugins/talelab/README.md).
 
 ## Install
 
+Already connected through studio.talelab.ai? That connection still works. Upgrading switches to www.talelab.ai. If your assistant asks, sign in on www once. Keep your existing connection until the new one works.
+
 Send this to Claude Code or Codex, and it does the rest:
 
-> Follow https://studio.talelab.ai/install.md to connect TaleLab for me.
+> Follow https://www.talelab.ai/install.md to connect TaleLab for me.
 
 Or by hand. Claude Code:
 
@@ -30,4 +32,4 @@ Then start a new conversation and say "Try TaleLab".
 
 ## License
 
-[MIT](LICENSE). The license covers the files in this repository. TaleLab itself is a service with its own [terms](https://studio.talelab.ai/terms).
+[MIT](LICENSE). The license covers the files in this repository. TaleLab itself is a service with its own [terms](https://www.talelab.ai/terms).
