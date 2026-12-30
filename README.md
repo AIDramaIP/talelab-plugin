@@ -4,7 +4,7 @@ Make short dramas on your [TaleLab](https://www.talelab.ai) canvas from Claude C
 
 ## Install
 
-Already connected through studio.talelab.ai? That connection still works. Upgrading switches to www.talelab.ai. If your assistant asks, sign in on www once. Keep your existing connection until the new one works.
+The old studio.talelab.ai address redirects to www.talelab.ai, including API and OAuth requests. Update the plugin or set your existing MCP server to `https://www.talelab.ai/api/mcp` directly. Sign in on www if prompted and check that your assistant can list the TaleLab tools. Never copy credentials between hosts.
 
 Send this to Claude Code or Codex, and it does the rest:
 

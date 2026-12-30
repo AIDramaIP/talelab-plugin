@@ -9,6 +9,8 @@ A TaleLab project is a short drama: a story (outline, cast, locations, look) and
 
 Each `talelab` tool explains its own arguments. This is how they work together.
 
+**They ask what could be better** (what to improve, what is wrong, is it good, is it ready, check it, polish it, finish it) about something that is there already: use the `improve` skill of this plugin first. It says what to look at, which most assistants leave out, and how to tell them.
+
 ## Where it goes
 
 Decide this first, from what the person wants:
@@ -87,7 +89,7 @@ It is advice, not a rule: do any step the person asks for, whenever they ask. Wh
 
 Videos of an episode are made one after another, each going on from the last frame before it. The best film is made one shot at a time: look at it, fit the next prompt to how it ended, then make that one.
 
-People keep their voice. TaleLab takes what somebody says out of the first clip in which they talk, alone, without effects and music, and sends that recording with every later clip they speak in, on the models that take one (`list_models`: keeps_voices). So let a lead talk calmly and alone in their first clip, have the person listen to it before you film on, name who speaks each line, and do not describe a voice anew later. When a voice is wrong or changed, call `keep_voice` with the person and the clip in which it was right, or with a recording they gave you (ask once whether they may use that person's voice). TaleLab listens to every finished clip, a minute or two after it is there. Where somebody sounds like another person, `read_canvas` says so and names the version of that clip in which they have their own voice, on every video model and for nothing: have the person hear both, and `use_version` puts it in its place. Film again only what still sounds wrong. Do not film the lines apart to lay them over a clip: that gives them one more voice.
+People keep their voice. TaleLab takes what somebody says out of the first clip in which they talk, alone, without effects and music, and sends that recording with every later clip they speak in, on the models that take one (`list_models`: keeps_voices). So let a lead talk calmly and alone in their first clip, have the person listen to it before you film on, name who speaks each line, and do not describe a voice anew later. All of this is for the people in part `cast`, in clips and in videos on cards of their own alike: whoever talks in more than one video goes in there first, under the name your prompts use. When a voice is wrong or changed, call `keep_voice` with the person and the clip in which it was right, or with a recording they gave you (ask once whether they may use that person's voice). TaleLab listens to every finished clip, a minute or two after it is there. Where somebody sounds like another person, `read_canvas` says so and names the version of that clip in which they have their own voice, on every video model and for nothing: have the person hear both, and `use_version` puts it in its place. Film again only what still sounds wrong. Do not film the lines apart to lay them over a clip: that gives them one more voice.
 
 Several reference pictures for one video: a shot takes the pictures of its people, its place and its objects by itself; to another video card, wire each picture card. This works on every model, up to the number `list_models` gives, also on one that by itself takes only a first and a last frame, such as Kling 4.5 Preview: TaleLab puts the pictures on one numbered picture and films from that. "Image 2" in a prompt is the second picture. On such a model a first frame of your own replaces the references, so choose one of the two. `stitch_pictures` is for a person who wants that one picture on the canvas, to see it or to arrange it. Then wire only that picture to the video, and "Image 2" is number 2 on it.
 
@@ -127,5 +129,5 @@ When someone has just connected TaleLab, or asks to try it, show them in one sma
 
 - When your app shows TaleLab's cards in the chat, the person already sees the pictures and lists on them: do not repeat them.
 - `delete_project` only when the person asks to delete that project. It can be restored for 30 days.
-- This is version **1.0.18** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
+- This is version **1.0.19** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
 - No `talelab` tools, or they ask for a sign-in: read https://www.talelab.ai/install.md and do its steps. They sign the person in again and give you the tools. Do not send the person to a settings menu for it.

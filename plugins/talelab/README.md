@@ -7,6 +7,7 @@ In Codex, changes that one word takes back again (writing the story, changing ca
 ## What is in it
 
 - The skill `talelab`, which tells the assistant how TaleLab's tools work together.
+- The skill `improve`, with which it looks through a project and says what would make it better: a few changes, the most valuable first, and which of them are free.
 - The skill `update`, with which it checks its own version and brings itself up to date.
 - The address of TaleLab's MCP server, `https://www.talelab.ai/api/mcp`.
 
@@ -32,6 +33,7 @@ Reading, writing and editing are free. Pictures, videos and text that TaleLab wr
 
 Once you have an episode:
 
+- "What would make this film better?"
 - "Tidy up the canvas I have open"
 - "Is my TaleLab plugin up to date?"
 - "The hand looks wrong at 0:07. Film just that moment again."
