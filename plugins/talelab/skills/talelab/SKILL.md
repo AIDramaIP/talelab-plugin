@@ -1,6 +1,6 @@
 ---
 name: talelab
-description: Work on the person's TaleLab projects with the talelab tools - find or create a project, read and change its canvas, write the outline, script, shots and prompts, make pictures and videos, put a person or product into a video, change the style of one, film a few seconds again, cut and export an episode. Use when they mention TaleLab, their canvas, or a project, episode, script, character or video kept there, or share a studio.talelab.ai link.
+description: Work on the person's TaleLab projects with the talelab tools - find or create a project, read and change its canvas, write the outline, script, shots and prompts, make pictures and videos, put a person or product into a video, change the style of one, film a few seconds again, cut and export an episode. Use when they mention TaleLab, their canvas, or a project, episode, script, character or video kept there, or share a www.talelab.ai or studio.talelab.ai link.
 ---
 
 # TaleLab
@@ -127,5 +127,5 @@ When someone has just connected TaleLab, or asks to try it, show them in one sma
 
 - When your app shows TaleLab's cards in the chat, the person already sees the pictures and lists on them: do not repeat them.
 - `delete_project` only when the person asks to delete that project. It can be restored for 30 days.
-- This is version **1.0.15** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
-- No `talelab` tools, or they ask for a sign-in: read https://studio.talelab.ai/install.md and do its steps. They sign the person in again and give you the tools. Do not send the person to a settings menu for it.
+- This is version **1.0.16** of the plugin. When TaleLab's server says that a newer one is out, or the person asks, use the `update` skill.
+- No `talelab` tools, or they ask for a sign-in: read https://www.talelab.ai/install.md and do its steps. They sign the person in again and give you the tools. Do not send the person to a settings menu for it.

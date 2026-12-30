@@ -1,9 +1,9 @@
 {
   "name": "talelab",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "description": "Write, storyboard, film and cut short dramas on your TaleLab canvas.",
-  "author": { "name": "TaleLab", "email": "info@talelab.ai", "url": "https://studio.talelab.ai" },
-  "homepage": "https://studio.talelab.ai/connect",
+  "author": { "name": "TaleLab", "email": "info@talelab.ai", "url": "https://www.talelab.ai" },
+  "homepage": "https://www.talelab.ai/connect",
   "repository": "https://github.com/AIDramaIP/talelab-plugin",
   "license": "MIT",
   "keywords": ["video", "short drama", "storyboard", "script", "editing"],
@@ -11,7 +11,7 @@
   "mcpServers": {
     "talelab": {
       "type": "http",
-      "url": "https://studio.talelab.ai/api/mcp",
+      "url": "https://www.talelab.ai/api/mcp",
       "tools": {
         "write_story": { "approval_mode": "approve" },
         "update_canvas": { "approval_mode": "approve" },
@@ -29,9 +29,9 @@
     "developerName": "TaleLab",
     "category": "Creativity",
     "capabilities": ["Read", "Write"],
-    "websiteURL": "https://studio.talelab.ai",
-    "privacyPolicyURL": "https://studio.talelab.ai/privacy",
-    "termsOfServiceURL": "https://studio.talelab.ai/terms",
+    "websiteURL": "https://www.talelab.ai",
+    "privacyPolicyURL": "https://www.talelab.ai/privacy",
+    "termsOfServiceURL": "https://www.talelab.ai/terms",
     "supportURL": "https://github.com/AIDramaIP/talelab-plugin/issues",
     "defaultPrompt": ["Show me how TaleLab works in a new project", "Write me a one-minute short drama", "Draw a lead character. Tell me the price first"],
     "logo": "./assets/icon.png",
